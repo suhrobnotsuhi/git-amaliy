@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hujjat</title>
+</head>
+<body>git commit
+
+    <nav>
+        <a href="#">Bosh sahifa</a>
+        <a href="#">Xizmatlar</a>
+        <a href="#">Biz haqimizda</a>
+        <a href="#">Aloqa</a>
+    </nav>
+
+    <main>
+        <h1>Sarlavha</h1>
+        <p>Bu yerda matnlar joylashadi.</p>
+    </main>
+
+    <footer>
+        <p>Mualliflik huquqi va boshqa matnlar</p>
+    </footer>
+
+</body>
+</html>
