@@ -14,12 +14,13 @@
     </nav>
 
     <main>
-         
+         <p><b>bu</b> <u>yerda</u>matnlar <i>joylashadi.</p>
         <p>xar xil matn</p>
     </main>
 
     <footer>
         <p>matn</p>
+        <h1>matn git</h1>
     </footer>
 
 </body>
