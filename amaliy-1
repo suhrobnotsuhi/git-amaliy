@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <title>Hujjat</title>
 </head>
-<body>git commit
+<body>
 
     <nav>
         <a href="#">Bosh sahifa</a>
@@ -14,12 +14,12 @@
     </nav>
 
     <main>
-        <h1>Sarlavha</h1>
-        <p>Bu yerda matnlar joylashadi.</p>
+         
+        <p>xar xil matn</p>
     </main>
 
     <footer>
-        <p>Mualliflik huquqi va boshqa matnlar</p>
+        <p>matn</p>
     </footer>
 
 </body>
